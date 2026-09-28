@@ -63,9 +63,9 @@ const html = `<title>Centa Brand Mark</title>
   <h2>on a home screen</h2>
   <div class="row">
     <div class="tile dark" style="justify-items:center"><div class="phone">
-      <div class="app"><i></i>Photos</div><div class="app"><img src="${png(path.join(assets, 'icon.png'))}" alt="Centa icon among other apps">centa</div><div class="app"><i></i>GCash</div><div class="app"><i></i>Maya</div>
+      <div class="app"><i></i>Photos</div><div class="app"><img src="${png(path.join(assets, 'icon.png'))}" alt="Centa icon among other apps">centa</div><div class="app"><i></i>Wallet</div><div class="app"><i></i>Notes</div>
     </div><span class="cap">iOS, dark wallpaper</span></div>
-    <div class="tile light" style="justify-items:center"><div class="phone" style="background:#e8e8e4"><div class="app" style="color:#333"><i style="background:#cfcfca"></i>Photos</div><div class="app" style="color:#333"><img src="${png(path.join(assets, 'icon.png'))}" style="border-radius:50%" alt="Centa icon, Android round mask">centa</div><div class="app" style="color:#333"><i style="background:#cfcfca"></i>GCash</div><div class="app" style="color:#333"><i style="background:#cfcfca"></i>Maya</div></div><span class="cap">Android, round mask</span></div>
+    <div class="tile light" style="justify-items:center"><div class="phone" style="background:#e8e8e4"><div class="app" style="color:#333"><i style="background:#cfcfca"></i>Photos</div><div class="app" style="color:#333"><img src="${png(path.join(assets, 'icon.png'))}" style="border-radius:50%" alt="Centa icon, Android round mask">centa</div><div class="app" style="color:#333"><i style="background:#cfcfca"></i>Wallet</div><div class="app" style="color:#333"><i style="background:#cfcfca"></i>Notes</div></div><span class="cap">Android, round mask</span></div>
     <div class="tile paper"><img src="${png(path.join(assets, 'splash-icon.png'))}" alt="splash icon, ink coin on off-white"><span class="cap">splash</span></div>
     <div class="tile dark"><img src="${png(path.join(assets, 'android-icon-monochrome.png'))}" alt="Android themed icon layer" style="background:#3a3a3a;border-radius:24px"><span class="cap">Android themed layer</span></div>
   </div>

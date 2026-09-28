@@ -1,6 +1,6 @@
 # centa-site
 
-The Centa website: landing page, privacy policy, terms of use and support. These are the URLs App Store Connect and Google Play Console ask for.
+The Centa website: landing page, release notes, privacy policy, terms of use and support. These are the URLs App Store Connect and Google Play Console ask for.
 
 Static HTML, one small build script, no framework. Deploys to GitHub Pages on every push to `main`.
 
@@ -22,7 +22,7 @@ Everything user-facing comes from `site.config.json`:
 | `developer` | Legal name shown in the policy, terms and footer. | set |
 | `contactEmail` | Support address. Must be monitored; Apple and Google email it. | set |
 | `postalAddress` | Physical address. Google Play requires a full street address for paid apps and shows it on the listing. | set |
-| `appStoreUrl`, `playStoreUrl` | Store links. Buttons render disabled until set. | empty |
+| `appStoreUrl`, `playStoreUrl` | Store links. Buttons render disabled until set. | App Store set; Play empty (not live yet) |
 | `formEndpoint` | A Formspree/Basin/etc. endpoint for the support form. Empty falls back to mailto. | empty |
 | `analytics.domain` | Plausible site domain. Empty disables analytics and the notice entirely. | empty |
 
@@ -32,7 +32,7 @@ At your DNS provider for jhere.site add a CNAME record: host `centa`, value `jhe
 
 ## Store forms
 
-- **Apple App Privacy:** "Data Not Collected" for every category. Purchases go through StoreKit; RevenueCat receives the receipt and an anonymous app user ID (declare under "Purchases" only if you list RevenueCat as a third party; it does not link to identity).
+- **Apple App Privacy:** "Data Not Collected" for every category. Centa is a paid app with no in-app purchases; the sale is handled entirely by the App Store, so there is nothing to declare under "Purchases".
 - **Google Play Data safety:** no data collected or shared. App does not use encryption in transit for user data (nothing is transmitted). Provide the privacy policy URL from this site.
 - **Account deletion (Play):** not applicable, no accounts. The support page still has a `#delete` section explaining how to remove local data, which reviewers like to see.
 

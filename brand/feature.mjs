@@ -31,7 +31,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 500" widt
   <text x="64" y="120" font-family="Arial, Helvetica, sans-serif" font-weight="700" font-size="22" letter-spacing="4" fill="#8A8A86">CENTA</text>
   <text x="64" y="230" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="60" fill="#FFFFFF">know what you can</text>
   <text x="64" y="300" font-family="Arial Black, Arial, Helvetica, sans-serif" font-weight="900" font-size="60" fill="#FFFFFF">spend today.</text>
-  <text x="64" y="370" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#B4B4B0">widgets for the 15th and the 30th. one tap to log. offline.</text>
+  <text x="64" y="370" font-family="Arial, Helvetica, sans-serif" font-size="26" fill="#B4B4B0">widgets from payday to payday. one tap to add. offline.</text>
   <g>${dots}</g>
 </svg>`;
 
